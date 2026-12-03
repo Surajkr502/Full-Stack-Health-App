@@ -1,0 +1,8 @@
+# --- Core Backend ---
+fastapi==0.115.6
+
+# --- Database ---
+pymongo==4.10.1
+
+# --- Env ---
+python-dotenv==1.0.1
