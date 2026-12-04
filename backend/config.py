@@ -18,3 +18,8 @@ RAZORPAY_KEY_SECRET = os.getenv("RAZORPAY_KEY_SECRET", "")
 FRONTEND_URL = os.getenv("FRONTEND_URL", "http://localhost:3000")
 MODEL_PATH = ROOT / "model" / "heart_model.joblib"
 
+FREE_LIMITS = {"predictions": 1, "chats": 5, "appointments": 0}
+PRO_LIMITS = {"predictions": 999999, "chats": 999999, "appointments": 999999}
+
+MONTHLY_AMOUNT_PAISE = 19900
+YEARLY_AMOUNT_PAISE = 99900
